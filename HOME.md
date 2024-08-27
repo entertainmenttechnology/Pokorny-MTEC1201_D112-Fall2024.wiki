@@ -11,7 +11,7 @@ _For office hours with the Prof., please request time via Discord DM or email_
 
 ## ASSIGNMENTS
 
-...standby
+_...will be posted here weekly_
 
 
 
