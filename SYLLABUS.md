@@ -12,7 +12,7 @@ Fall 2024
 
 ## COURSE INFORMATION
 
-When: 	Tuesday, 10:00 AM - 1:20 PM
+When: 	        Friday, 2:15 PM - 5:35 PM
 
 Modality:	In-Person
 
@@ -85,6 +85,157 @@ By signing up for this class, you are making a commitment to fully participate, 
 * In the case of an absence, check GitHub and contact a classmate to catch up on what you missed. Contact the instructor if you have additional questions.
 * Each student is asked to play their part in supporting our class, by contributing regularly to peer groups via Discord, for feedback and technical support.
 * Midterm and Final Project critiques are mandatory and cannot be made up. Missing a critique will result in a deduction of one letter grade for the corresponding project.
+
+## GRADING
+
+* Participation: 20%
+* Weekly "Short Study" Assignments: 35%
+* Midterm Project: 20%
+* Final Project: 25%
+* Extra Credit: up to 5%
+
+Participation will be graded out of 3 points:
+
+3 = full participation: fully present, on task, and supportive of classmates throughout the class session.
+
+2 = partial participation: late arrival or early departure, on task for some of the time.
+
+1 = minimal participation: absent from the lab for more than 30 minutes, minimally on task.
+
+0 = no participation.
+
+Weekly "Short Study" Assignments will be graded out of 10 points, based on completion of requirements. Midterm and Final projects will be graded on a standard A-F scale, according to criteria detailed in the final project assignment.
+All work must be submitted on time. Any late assignment will drop one letter grade per class session that it is late. Please contact your instructor if there are extenuating circumstances, in which case lateness may be excused on a case by case basis.
+
+## ACADEMIC INTEGRITY POLICY
+
+Students and all others who work with information, ideas, texts, images, music, inventions, and other intellectual property owe their audience and sources accuracy and honesty in using, crediting, and citing sources. As a community of intellectual and professional workers, the College recognizes its responsibility for providing instruction in information literacy and academic integrity, offering models of good practice, and responding vigilantly and appropriately to infractions of academic integrity. Accordingly, academic dishonesty is prohibited in The City University of New York and at New York City College of Technology and is punishable by penalties, including failing grades, suspension, and expulsion. The complete text of the College policy on Academic Integrity may be found in the catalog.
+
+All borrowed text, code, or media used for this course must be attributed to the original creator, whether human or AI. Any direct text quotes from another source must be specified with quotes and appropriately cited. Code borrowed from another source at more than four lines in length must be attributed as a //comment within the code itself. If you are unsure of whether or not your work may constitute plagiarism, please check with your instructor before submitting. Any instance of plagiarism will be reported to the MTEC Program Director, the Chair of ENT, and City Tech’s Academic Integrity Officer.
+
+## COURSE ACCOMMODATIONS FOR STUDENTS WITH DISABILITIES
+
+In order to receive disability-related academic accommodations students must first be registered with the Center for Student Accessibility. Students who have a documented disability or suspect they may have a disability are invited to set up an appointment with the Center (phone: 718–260–5143). If you have already registered with the Center, please provide your professor with the course accommodation form and discuss your specific accommodation with them.
+
+## A NOTE ON CITY TECH'S COUNSELING CENTER
+
+The Counseling Services Center supports the educational, emotional and career development of City Tech students by providing opportunities for skill development, counseling and referrals that address obstacles to success. The Center is currently available to students remotely and in-person. For questions and appointments, contact the Center at counseling@citytech.cuny.edu or 718-260-5030.
+
+## INCLUSIVITY
+
+Part I. Name + Pronoun Usage This course consists of individual work and group discussion. We must therefore strive to create an atmosphere of inclusion and mutual respect: all students will have their chosen gender pronoun(s) and chosen name recognized. If the class roster does not align with your name, gender, and/or pronouns, please inform the instructor.
+
+Part II. Inclusivity Statement It is my intent that students from all diverse backgrounds and perspectives be well-served by this course, that students’ learning needs be addressed both in and out of class, and that the diversity that the students bring to this class be viewed as an asset, resource, strength, and benefit, rather than a checklist item or worse, a hindrance. It is my intent to present materials and activities that are respectful of diversity: gender identity, sexuality, disability, age, socioeconomic status, ethnicity, race, nationality, religion, and culture. Your suggestions are encouraged and appreciated. Please let me know ways to improve the effectiveness of the course for you personally, or for other students or student groups. Feel free to reach out to me via email or Discord at any time about any issues concerning you or with any such ideas.
+
+## COURSE SCHEDULE / CALENDAR
+
+The topics and schedule are subject to change as needed. Assignment details and requirements are announced in class and posted to our GitHub Wiki each week.
+
+# 8/30 - SESSION 1
+TOPIC
+Introductions
+Course Overview
+What is Computational Art and Design?
+9/6 - SESSION 2
+TOPIC
+Drawing with Algorithms: Instructions-Based Art and Design
+TECHNIQUE
+Introduction to programming environment and related tools
+Introduction to programming structure, comments, syntax
+Drawing: coordinates, points, lines, graphics primitives, colors
+9/13 - SESSION 3
+TOPIC
+Interactive Images and User Input
+Starting to define our terms: interactive, reactive/responsive, participatory, dynamic, generative
+TECHNIQUE
+Program flow: setup and draw, code blocks
+Variables- data types, declaration, initialization
+Variable scope (global, block, function)
+Operators: arithmetic (including modulus), boolean, comparison
+Basic user input using mouse and keyboard
+9/20 - SESSION 4
+TOPIC
+The "If" Conditions for Interactivity
+Creating Uncertainty
+TECHNIQUE
+Conditional statements
+Random function
+Event functions
+Flow charting and designing for interactivity
+9/27 - SESSION 5
+TOPIC
+Time-Based Media, Strategies for Animation
+Introduction to Midterm Projects
+TECHNIQUE
+Loading external media assets: images and fonts
+Working with motion: speed, direction, translation, easing, and interpolation
+Variable incrementation and de-incrementation
+System clock, millis(), one-time + repeating timers
+10/4 - NO CLASS
+10/11 - NO CLASS
+10/18 - SESSION 6
+TOPIC
+Functions and Modularity
+Programming State Changes Part 1
+Interface review- graphical buttons, overlay triggers, etc.
+TECHNIQUE
+Creating user-defined functions
+Function arguments and parameters
+Return statement
+Coding state changes
+10/25 - SESSION 7
+TOPIC
+Review and Special Topics Related to Midterm (By Request)
+Playtesting Midterm WIP
+TECHNIQUE
+Review and special topics
+11/1 - SESSION 8
+TOPIC
+Midterm Project Presentations
+TECHNIQUE
+Critique of Midterm Projects
+11/8 - SESSION 9
+TOPIC
+Iteration + Patterns
+TECHNIQUE
+While and For loops
+11/15 - SESSION 10
+TOPIC
+Storing Data in Arrays
+TECHNIQUE
+Working with Arrays
+11/22 - SESSION 11
+TOPIC
+Introduction to Object Oriented Programming
+Introduction to Final Projects
+TECHNIQUE
+Objects and classes
+Constructor and methods
+Arrays of objects
+11/27 - SESSION 12 - [WEDNESDAY] 
+TOPIC
+OOP "Remix" / OOP Review Continued
+Working with Libraries
+p5 Sound Library
+TECHNIQUE
+Constructing and deconstructing OOP classes, Continued
+Implementing libraries
+11/29 - NO CLASS - [FRIDAY]
+12/6 - SESSION 13
+TOPIC
+Special Topic: Detecting Image Intersection and "Collision Detection" for Games
+Special Topics TBD / Review
+TECHNIQUE
+"Simple" and OOP collision techniques
+TBD
+12/13 - SESSION 14
+TOPIC
+Playtesting and Work-in-Progress Critiques for Final Projects
+Special Topics TBD / Review
+12/20 - SESSION 15
+TOPIC
+FINAL PROJECTS DUE: Project Presentations / Critiques
+
 
 
 
