@@ -6,7 +6,7 @@ Here is our [SYLLABUS](https://github.com/entertainmenttechnology/Pokorny-MTEC12
 
 Here's a list of [RESOURCES](https://github.com/entertainmenttechnology/Pokorny-MTEC1201_D112-Fall2024/wiki/RESOURCES)
 
-_For office hours with the Prof., please request time via Discord DM or email_
+_For office hours with the Prof., please request time via Discord DM or email._
 
 
 ## ASSIGNMENTS
