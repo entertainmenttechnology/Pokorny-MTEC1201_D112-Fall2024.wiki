@@ -1,6 +1,6 @@
 Welcome to the Wiki for MTEC 1201 Computer Programming for Interactive Media I.
 
-This section [D112] meets on Fridays w/ Prof. Pokorny. 
+_NOTE: There are multiple sections of this course. This section [D112] meets on Fridays w/ Prof. Pokorny. _
 
 Here is our [SYLLABUS](https://github.com/entertainmenttechnology/Pokorny-MTEC1201_D112-Fall2024/wiki/SYLLABUS)
 
