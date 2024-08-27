@@ -7,7 +7,8 @@ _Have an idea for this list? DM me on Discord!_
 ### City Tech Resources    
 [Connecting to City Tech WiFi](http://it.citytech.cuny.edu/student-wifi.aspx)     
 [CUNY EduRoam WiFi](https://www.cuny.edu/about/administration/offices/cis/technology-services/eduroam/)
-[City Tech Student Hub](https://www.citytech.cuny.edu/current-student/)    
+
+[City Tech Student Hub](https://www.citytech.cuny.edu/current-student/)
   
 ### p5.js Library 
 [p5.js home](https://p5js.org/)       
