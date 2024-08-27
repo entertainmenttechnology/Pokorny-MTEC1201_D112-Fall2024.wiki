@@ -4,7 +4,7 @@ _NOTE: There are multiple sections of this course. This section [D112] meets on 
 
 Here is our [SYLLABUS](https://github.com/entertainmenttechnology/Pokorny-MTEC1201_D112-Fall2024/wiki/SYLLABUS)
 
-Here's a list of RESOURCES
+Here's a list of [RESOURCES](https://github.com/entertainmenttechnology/Pokorny-MTEC1201_D112-Fall2024/wiki/RESOURCES)
 
 _For office hours with the Prof., please request time via Discord DM or email_
 
