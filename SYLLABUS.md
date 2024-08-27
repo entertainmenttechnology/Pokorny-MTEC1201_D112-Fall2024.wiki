@@ -52,3 +52,39 @@ We will create small peer groups for extra tech support during and outside of cl
 * Midterm Project – a largely self-directed work exploring the topics covered in the first half of the semester, while expanding upon one or more short study assignments. These are multi-week, scaffolded projects with work-in-progress deadlines, peer playtesting, and final critiques.
 * Final Project – a largely self-directed work, supported by independent research and iterative project development. Students present proposals for the instructor to green-light, which includes a calendar of tasks and deliverables. These are multi-week, scaffolded projects with work-in-progress deadlines, peer playtesting, and final critiques.
 
+## REQUIRED MATERIALS
+
+* A sketchbook, or paper to sketch with (does not need to be exclusive to this class).
+* A Mac or PC computer with internet access for assignments outside of class (either your own, or from a lab on campus)
+* Free software and accounts: Discord, Github, OpenProcessing, Google Chrome Browser.
+
+## EXPECTATIONS
+
+By signing up for this class, you are making a commitment to fully participate, support your classmates as best you can, and do your part in creating a positive class environment. For our course to run smoothly, everyone must:
+* Show up to class on time, ready to contribute.
+* Check Discord regularly for group and private messages.
+* Check our class GitHub repo regularly for posted assignments.
+* Back up work regularly.
+* Spend at least 3-5 additional hours a week (outside of class) on class projects and exercises. Midterm and * Final Projects may require additional time, depending on your ambition. Budget more time each week than may be needed.
+* Reach out to your peer group and your instructor via Discord with questions.
+* Push creatively and technically. Stay open and curious.
+
+## COMMUNICATION
+
+* To contact your instructor with a brief, private question or message, send a DM (Direct Message) through Discord.
+* If you have a question that may be relevant to the group, post in the #general channel on Discord for all to see and comment on.
+* Use Discord for easy communications with your classmates as well—you can DM individuals or selected groups.
+* To discuss a longer matter with your instructor, set up an appointment for office hours.
+
+## PARTICIPATION POLICY
+
+* We will begin promptly at the start of each class.
+* As our work is interdependent, it is critical for everyone to be fully present, participating, and engaging in the course.
+* If absent from class, this will impact other students and lab activities. If you will be late or absent, DM your instructor via Discord ASAP.
+* Absences may be excused in the following cases: illness, religious observance with advanced notice, and on a case-by-case basis for other critical events and extenuating circumstances.
+* In the case of an absence, check GitHub and contact a classmate to catch up on what you missed. Contact the instructor if you have additional questions.
+* Each student is asked to play their part in supporting our class, by contributing regularly to peer groups via Discord, for feedback and technical support.
+* Midterm and Final Project critiques are mandatory and cannot be made up. Missing a critique will result in a deduction of one letter grade for the corresponding project.
+
+
+
