@@ -18,3 +18,19 @@ I sent you email invites to the Discord and OP class site, please let me know AS
 I highly recommend reading all of ["What is Code?" by Paul Ford](https://www.bloomberg.com/graphics/2015-paul-ford-what-is-code). This interactive article came out in 2015 and is considered a masterpiece by many software developers. It is long. It can take a few hours to read, if really soaking it in, versus skimming through it quickly. At least skim it, slowing down when finding new concepts. But it's worth really taking your time with it, investing a few hours. If you have already read it, I still recommend revisiting it! The code for this article is open source and still actively maintained, though you may come across a bug here and there. (If you find a bug, you can [submit it here](https://github.com/BloombergGraphics/whatiscode)). 
 
 ## WHAT WE LOOKED AT
+
+PROCESS ART:
+* Sol LeWitt: https://drawing-series.endquote.com , https://www.youtube.com/watch?v=Gc-c-pYGCrw
+* Robert Smithson: https://www.diaart.org/visit/visit-our-locations-sites/robert-smithson-spiral-jetty
+
+COMPUTER ART:
+* Lillian Schwarz: https://vimeo.com/98960229
+* Casey Reas: https://www.youtube.com/watch?v=_8DMEHxOLQE
+
+[How to Draw with Code](https://www.youtube.com/watch?v=_8DMEHxOLQE), from the now defunct [Creator's Project](https://www.vice.com/en/topic/the-creators-project) mini-doc series, featuring [Casey Reas](https://reas.com/) and [Processing](https://processing.org/).       
+  
+[Welcome to p5.js Interactive Video](https://hello.p5js.org/).  
+  
+[p5.js homepage](https://p5js.org/).  
+  
+[OpenProcessing coding inspiration](https://openprocessing.org/discover/#/trending).
