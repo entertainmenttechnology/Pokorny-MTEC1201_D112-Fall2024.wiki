@@ -29,8 +29,8 @@ COMPUTER ART:
 
 OPEN PROCESSING & P5.JS:     
   
-[Welcome to p5.js Interactive Video](https://hello.p5js.org/).  
+* [Welcome to p5.js Interactive Video](https://hello.p5js.org/).  
   
-[p5.js homepage](https://p5js.org/).  
+* [p5.js homepage](https://p5js.org/).  
   
-[OpenProcessing coding inspiration](https://openprocessing.org/discover/#/trending).
+* [OpenProcessing coding inspiration](https://openprocessing.org/discover/#/trending).
