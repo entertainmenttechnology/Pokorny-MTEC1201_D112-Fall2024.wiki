@@ -27,7 +27,7 @@ COMPUTER ART:
 * Lillian Schwarz: https://vimeo.com/98960229
 * Casey Reas: https://www.youtube.com/watch?v=_8DMEHxOLQE
 
-[How to Draw with Code](https://www.youtube.com/watch?v=_8DMEHxOLQE), from the now defunct [Creator's Project](https://www.vice.com/en/topic/the-creators-project) mini-doc series, featuring [Casey Reas](https://reas.com/) and [Processing](https://processing.org/).       
+OPEN PROCESSING & P5.JS:     
   
 [Welcome to p5.js Interactive Video](https://hello.p5js.org/).  
   
