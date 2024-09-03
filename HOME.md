@@ -11,7 +11,7 @@ _For office hours with the Prof., please request time via Discord DM or email._
 
 ## ASSIGNMENTS
 
-_...will be posted here weekly_
+[SESSION 01: 8-30](https://github.com/entertainmenttechnology/Pokorny-MTEC1201_D112-Fall2024/wiki/SESSION-01)
 
 
 
