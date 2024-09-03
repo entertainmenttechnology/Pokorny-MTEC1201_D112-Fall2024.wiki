@@ -1,4 +1,4 @@
-### Getting Started
+### GETTING STARTED
 * Join our class Discord server
 * Join [OpenProcessing.org](https://openprocessing.org/signin)
 * Join our Open Processing Class site. We will begin using it next class.
