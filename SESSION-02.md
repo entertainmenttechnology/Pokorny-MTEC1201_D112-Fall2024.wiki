@@ -1,4 +1,4 @@
-## Due Friday, 9/13
+## DUE FRIDAY, 9/13
 
 ### **Familiarize Yourself with the following...**        
 Resources on the p5.js website: 
