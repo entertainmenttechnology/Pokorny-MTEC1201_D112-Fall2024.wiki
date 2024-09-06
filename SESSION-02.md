@@ -53,6 +53,7 @@ Play around with [Adobe Color](https://color.adobe.com/create/color-wheel) for s
 Want to get deeper into color theory? Check out this short article [Understanding Color: a Visual Guide](https://creativecloud.adobe.com/cc/discover/article/understanding-color-a-visual-guide). 
   
 **Creative Coding Spotlight...** 
+
 Check out the #inspiration channel on our class Discord for OpenProcessing faves!
 
 ## What We Looked At:
