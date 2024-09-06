@@ -55,7 +55,7 @@ Want to get deeper into color theory? Check out this short article [Understandin
 ## **Creative Coding Spotlight...**     
 Check out the #inspiration channel on our class Discord for OpenProcessing faves!
 
-## What we looked at:
+## What We Looked At:
 
 - computer graphics pioneer [John Whitney](https://www.youtube.com/watch?v=cP5Mj6ZvZJc)
 
