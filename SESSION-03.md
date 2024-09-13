@@ -29,7 +29,8 @@ Create a responsive drawing using p5.js involving user input, inspired by the th
 The drawing must react to the mouse and/or keyboard in some way and must include the following:
 * use of at least two declared variables (named by you)    
 * at least one of the following system variables: mouseX, mouseY, pmouseX, pmouseY   
-* use of at least one arithmetic operator (+, -, *, /) and at least one value incrementing (increasing) or decrementing (decreasing) over time      
+* use of at least one arithmetic operator (+, -, *, /) 
+* use of at least one value incrementing (increasing) or decrementing (decreasing) over time
 * use of at least one event function: keyPressed() and/or mousePressed()      
 * A developed concept and techniques moving beyond the in-class demos    
 * //Comments at the top of your sketch, including: 
@@ -48,11 +49,3 @@ For video tutorials relating to this week's topics, check out The Coding Train:
   
 ## **What We Looked At...**     
 ["The Artist & The Computer" - 1976](https://www.youtube.com/watch?v=GRFPV9smRyg)
-
-  
-  
-  
-
-
-
-  
