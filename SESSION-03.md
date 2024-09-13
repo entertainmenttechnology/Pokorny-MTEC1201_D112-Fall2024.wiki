@@ -46,8 +46,9 @@ For video tutorials relating to this week's topics, check out The Coding Train:
 * [Define Your Own Variables](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/2-variables/2-define-variables)    
 * [Incrementation Operators](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/2-variables/3-incrementation)  
   
-## **Creative Coding Spotlight...**     
+## **What We Looked At...**     
 ["The Artist & The Computer" - 1976](https://www.youtube.com/watch?v=GRFPV9smRyg)
+
   
   
   
