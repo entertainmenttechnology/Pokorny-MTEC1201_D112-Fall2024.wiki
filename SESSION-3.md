@@ -38,7 +38,7 @@ The drawing must react to the mouse and/or keyboard in some way and must include
     * A brief explanation of the concept or theme you are choosing to explore for the semester and how this sketch ties into it.   
     * Instructions for the user (for example, "press mouse to see the tree fall") 
 
-Save the completed sketch as "SS2_[FirstName + Last Initial]" (for example, "SS2_IanP"). Submit to our OpenProcessing Class Site "SS2" collection **before the beginning of class on 9/20** and also have the sketch ready to show for that class.    
+Save the completed sketch as "SS2_[FirstName + Last Initial]" (for example, "SS2_IanP"). Submit to our OpenProcessing Class Site "Short Study #2" collection **before the beginning of class on 9/20** and also have the sketch ready to show for that class.    
   
 ## **Supplemental/Optional:**  
 For video tutorials relating to this week's topics, check out The Coding Train:  
