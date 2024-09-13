@@ -47,8 +47,7 @@ For video tutorials relating to this week's topics, check out The Coding Train:
 * [Incrementation Operators](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/2-variables/3-incrementation)  
   
 ## **Creative Coding Spotlight...**     
-[Short doc](https://vimeo.com/98960229) on computer art pioneer [Lillian Schwartz](http://lillian.com/)   
-and her short film [Kinesis](http://lillian.com/films/) (1975)    
+
   
   
   
