@@ -35,7 +35,6 @@ Note: when using the random() function, avoid triggering the function continuous
   
 Save the completed sketch as "SS3_[FirstName + Last Initial]" (for example, "SS3_IanP"). Submit to our OpenProcessing Class Site "SS3" collection **before the beginning of class on 9/27**.    
 
-
 ## **Supplemental/Optional:**    
 I recommend this [interactivity](https://archive.p5js.org/learn/interactivity.html) tutorial for further review of interactive basics.  
 For video tutorials relating to this week's topics, check out The Coding Train:  
@@ -46,3 +45,4 @@ For video tutorials relating to this week's topics, check out The Coding Train:
 * [boolean variables](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/3-conditionals/4-boolean)  
 
 ## **Creative Coding Spotlight...**
+- [Rachel Rossin](https://art21.org/watch/new-york-close-up/rachel-rossins-digital-homes/)
