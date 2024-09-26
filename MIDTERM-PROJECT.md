@@ -21,7 +21,7 @@ _Using the p5.js library, complete an interactive work inspired by your chosen t
 *  Scale! Scale! Scale! (Scope the project appropriately for the time allotted.)    
 *  Prioritize compelling concepts and choices over volume!    
 *  Sketch out the logic, structure, and visuals before beginning to code. Have clear coding goals.         
-*  Start simple. Meet the basic requirements first. Add more flair and icing as time allows for it.    
+*  Start simple. Meet the basic requirements first. Add more flair and detailing as time allows.    
 *  Save your code often, which will create a more detailed version history to refer to.     
 *  Using program states will be critical for this project. Refer back to our demos for multiple states examples.    
   
