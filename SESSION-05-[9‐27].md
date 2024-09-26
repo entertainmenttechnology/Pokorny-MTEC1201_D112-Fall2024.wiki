@@ -33,8 +33,7 @@ For going further, check out:
 * [sine and cosine](https://p5js.org/examples/angles-and-motion-sine-cosine/)  
   
 ## **Creative Coding Spotlight...**     
-[Refik Anadol short doc](https://www.wired.com/video/watch/obsessed-how-this-guy-uses-machine-learning-to-create-installations).  
-See more projects on [his website](https://refikanadol.com/).    
+.......... 
   
   
   
