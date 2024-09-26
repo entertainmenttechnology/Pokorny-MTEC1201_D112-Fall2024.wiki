@@ -1,5 +1,5 @@
-## Due before class on Wednesday, 10/9   
-_Note: We do not have class on 10/2_   
+## Due before class on Friday, 10/18
+_Note: We do not have class on 10/4 & 10/11_   
 
 
 ### **Familiarize Yourself with the following...**                
@@ -22,7 +22,7 @@ Building upon your chosen theme, create a responsive sketch in p5.js including:
 * You may use the previous assignments as a starting point, or begin a completely new sketch.   
 * Include as a comment at the top of your sketch: your name, title, theme, any instructions for the user.    
   
-Save the completed sketch as "SS4_[FirstName + Last Initial]" (for example, "SS4_AllisonB"). Submit to our OpenProcessing Class Site "SS4" collection **before the beginning of class on 10/9**.      
+Save the completed sketch as "SS4_[FirstName + Last Initial]" (for example, "SS4_IanP"). Submit to our OpenProcessing Class Site "SS4" collection **before the beginning of class on 10/18**.      
   
 ## **Supplemental / Optional...**   
 For going further, check out:  
