@@ -1,4 +1,4 @@
-## **Midterm Project**
+# **Midterm Project**
 _Using the p5.js library, complete an interactive work inspired by your chosen theme from this semester, choosing one of these options:_  
   
 1. **Short Study Compilation:** Select three (or more) of your short studies from this past semester. Create an interactive user experience combining these sketches, so that a user may clearly navigate between the distinct experiences within a single sketch. For example, when starting the sketch, a navigational menu with rollovers may appear for choosing between the different experiences. Or perhaps each experience leads sequentially into the next one based on particular conditions or timers. The navigation may be as straight forward or as creative / experimental as you wish it to be-- as long as the experience has clear cues for navigation.     
@@ -25,7 +25,7 @@ _Using the p5.js library, complete an interactive work inspired by your chosen t
 *  Save your code often, which will create a more detailed version history to refer to.     
 *  Using program states will be critical for this project. Refer back to our demos for multiple states examples.    
   
-# **Due Dates:**
+## **Due Dates:**
 * **Wednesday, 10/25: Work in Progress Draft due.** 
 This sketch must be runnable. You can work on any aspect of your midterm project, and not all requirements need to be included for the WIP. The WIP should show about a week's worth of development towards the midterm (at least 3-5 hours spent outside of class). Save the completed sketch as "Midterm_WIP_[FirstName + Last Initial]" (for example, "Midterm_WIP_IanP"). Submit to our OpenProcessing class site "Midterm WIP" collection.  
 * **Wednesday, 11/01: Completed Midterm Projects due.** 
