@@ -4,7 +4,7 @@ _Note: We do not have class on 10/4 & 10/11_
 
 ### **Familiarize Yourself with the following...**                
 p5.js functions:    
-* [preload()](https://p5js.org/reference/#/p5/preload)    
+* [preload()](https://p5js.org/reference/p5/preload/)    
 * image related: [loadImage()](https://p5js.org/reference/p5/loadImage), [image()](https://p5js.org/reference/p5/image), [imageMode()](https://p5js.org/reference/p5/imageMode)  
 * text related: [text()](https://p5js.org/reference/p5/text), [textAlign()](https://p5js.org/reference/p5/textAlign), [textSize()](https://p5js.org/reference/p5/textSize)  
 * time related: [millis()](https://p5js.org/reference/p5/millis), and more functions under "time and date" in [p5.js reference](https://p5js.org/reference/)
