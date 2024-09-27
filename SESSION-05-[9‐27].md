@@ -33,7 +33,8 @@ For going further, check out:
 * [sine and cosine](https://p5js.org/examples/angles-and-motion-sine-cosine/)  
   
 ## **Creative Coding Spotlight...**     
-.......... 
+* [Jenny Holzer](https://art21.org/watch/extended-play/jenny-holzer-programming-short/)
+* [Scanimate](https://www.youtube.com/watch?v=0wxc3mKqKTk)
   
   
   
