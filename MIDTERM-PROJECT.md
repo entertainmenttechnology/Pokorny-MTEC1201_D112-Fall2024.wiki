@@ -28,7 +28,7 @@ _Using the p5.js library, complete an interactive work inspired by your chosen t
 ## **Due Dates**
 * **Wednesday, 10/25: Work in Progress Draft DUE** 
 
-This sketch must be runnable. You can work on any aspect of your midterm project, and not all requirements need to be included for the WIP. The WIP should show about a week's worth of development towards the midterm (at least 3-5 hours spent outside of class). Save the completed sketch as "Midterm_WIP_[FirstName + Last Initial]" (for example, "Midterm_WIP_IanP"). Submit to our OpenProcessing class site "Midterm WIP" collection. 
+This sketch must be runnable. You can work on any aspect of your midterm project, and not all requirements need to be included for the WIP. The WIP should show at least a week's worth of development towards the midterm (minimum of 3-5 hours spent outside of class). Save the completed sketch as "Midterm_WIP_[FirstName + Last Initial]" (for example, "Midterm_WIP_IanP"). Submit to our OpenProcessing class site "Midterm WIP" collection. 
  
 * **Wednesday, 11/01: Completed Midterm Projects DUE** 
 
