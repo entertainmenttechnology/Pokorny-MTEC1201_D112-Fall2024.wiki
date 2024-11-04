@@ -27,5 +27,7 @@ _For office hours with the Prof., please request time via Discord DM or email._
 
 [SESSION 07: 10/25](https://github.com/entertainmenttechnology/Pokorny-MTEC1201_D112-Fall2024/wiki/SESSION-07-%5B10%E2%80%9025%5D)
 
+[SESSION 08: 11/1](https://github.com/entertainmenttechnology/Pokorny-MTEC1201_D112-Fall2024/wiki/SESSION-08-%5B11%E2%80%9001%5D)
+
 
 
