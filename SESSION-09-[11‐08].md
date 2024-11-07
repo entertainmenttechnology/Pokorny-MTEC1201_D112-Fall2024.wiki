@@ -19,7 +19,7 @@ Building upon your chosen theme, create a **responsive** sketch in p5.js involvi
 **For an extra challenge:**
 * Consider strategies for bringing more unpredictability to the sketch, for a more engaging experience.
 
-Save the completed sketch as "SS5-[FirstName + Last Initial]" (for example, "SS5-IanP"). Submit to our OpenProcessing Class Site "SS5" collection **before the beginning of class on 11/12**.   
+Save the completed sketch as "SS5-[FirstName + Last Initial]" (for example, "SS5-IanP"). Submit to our OpenProcessing Class Site "SS5" collection **before the beginning of class on 11/15**.   
   
 ## **Supplemental/Optional:**    
 For video tutorials relating to this week's topics, check out [while and for loops](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/4-loops/1-while-for) on The Coding Train.  
