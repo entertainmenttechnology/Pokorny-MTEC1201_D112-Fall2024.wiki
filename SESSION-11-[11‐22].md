@@ -1,4 +1,5 @@
-## REMINDER: We have class on Wednesday 11/27, and no class on Friday 11/29.
+## REMINDER: 
+We have class on Wednesday 11/27, and no class on Friday 11/29.
 
 ## Due before class on Wednesday, 11/27 
  
